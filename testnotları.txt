@@ -1,0 +1,9 @@
+ Girdi   | Beklenen | Gerçekleşen | Geçti mi?
+   50    | kendisi  | büyük dedi  | evet
+   25    | küçük    | büyük dedi  |evet
+   75    | büyük    | küçük dedi  |evet
+1 ve 100 | 1 ve 100 | büyült ve küçült dedi|evet
+0,150,-5 | 0,150,-5 | büyült ve küçült dedi|evet
+elli     | elli     | hata verdi| hayir
+         | hiçbişey | hata verdi|hayir
+5 yanlış | 5 yanlış | tahmin hakkım bitti|evet

@@ -5,7 +5,7 @@ gorev_basladi = True
 hedefgorundumu = False
 ismin_nedir = "ahmet"
 print(int(7.9))
-print("irtifa: "  + str(12.3))
+
 
 
 print(takimadi)

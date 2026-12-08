@@ -12,9 +12,9 @@ else:
 
 
 hedef = int(input("Hedef Görüldü mü? Eğer evet ise 1: Hayır ise 2: "))
-if hedef == int(1):
+if hedef == 1:
     print("Güzel bir haber. ")
-elif hedef == int(2):
+elif hedef == 2:
     print("ARAMAYA DEVAM EDİN!")
 else:
     print("Lütfen Geçerli Bir şey Yazın. ")
