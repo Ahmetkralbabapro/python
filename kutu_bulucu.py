@@ -55,3 +55,19 @@ print(konum_bul(kutular, "P-101") == "A-3")
 print(konum_bul(kutular, "P-103") == "A-5")
 print(konum_bul(kutular, "P-104") == "A-6")
 print(konum_bul(kutular, "P-999") == "BULUNAMADI")
+
+def mesaj_hazirla(kod,konum):
+     if konum == "BULUNAMADI":
+         return (f"{kod} Bulunamadı.")
+     else:
+         return (f"{kod} kutusu {konum} konumunda. ")
+
+while True:
+    x = input("Bulmak İstediğin Kod Nedir? Çıkmak İçin q/Q. ")
+    if x == "Q" or x == "q":
+        print("Görüşmek Üzere ")
+        break
+    else:
+        y = konum_bul(kutular,x)
+        z = mesaj_hazirla(x,y)
+        print(z)
